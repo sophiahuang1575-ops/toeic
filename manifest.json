@@ -1,0 +1,15 @@
+{
+  "name": "多益單字",
+  "short_name": "多益單字",
+  "description": "每天 10 個多益單字，依記憶曲線自動複習",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4f0",
+  "theme_color": "#1f7a6b",
+  "lang": "zh-Hant",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
